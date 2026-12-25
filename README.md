@@ -13,15 +13,6 @@
   <a href="https://github.com/Neonrust1/Pentiment-Ultrawide-Fix/issues">Report a bug</a>
 </p>
 
-<p align="center">
-  <a href="assets/farm-wide.png"><img src="assets/farm-wide.png" width="100%" alt="Ultrawide view of Gertner farm with the seated farmer on the left and the animal pen on the right"></a>
-  <br><sub><strong>Ultrawide</strong> &nbsp; 3440 × 1440 &nbsp; · &nbsp; 43:18</sub>
-</p>
-
-<p align="center">
-  <a href="assets/farm-original.png"><img src="assets/farm-original.png" width="74.42%" alt="The same camera position on Gertner farm at the original 16:9 framing"></a>
-  <br><sub><strong>Original framing</strong> &nbsp; 2560 × 1440 &nbsp; · &nbsp; 16:9</sub>
-</p>
 
 At Gertner farm, the wider view reveals **440 extra pixels on each side**. You can see the seated farmer on the left and more of the pen on the right. The camera keeps the same position, vertical framing and character scale. That’s **34.375% more width** without stretching the image or cropping the top and bottom.
 
